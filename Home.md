@@ -1,3 +1,3 @@
 # Estudo Kubernetes
 
-* [Instalação](Instalação-Kubectl-Minikube.md)
+* [Instalação](Instalação-Kubectl-Minikube)
