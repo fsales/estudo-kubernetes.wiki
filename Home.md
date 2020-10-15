@@ -1,3 +1,3 @@
 # Estudo Kubernetes
 
-* [Instalação](/Instalação/Instalação.md)
+* [Instalação](/Instalação/Instalação)
