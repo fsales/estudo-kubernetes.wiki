@@ -68,3 +68,8 @@ kubectl logs {nome_pod}
 ```sh
 kubectl apply {diretorio}/{nome_arquivo.yaml}
 ```
+* Lista URL pod minikube
+
+```sh
+minikube service {nome_service} --url
+```
