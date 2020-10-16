@@ -20,3 +20,9 @@ minikube status
 ```sh
 kubectl create -f {nome_pasta} ou {nome_arquivo.yaml}
 ```
+
+* Remover 
+
+```sh
+kubectl delete -f {nome_pasta} ou {nome_arquivo.yaml}
+```
