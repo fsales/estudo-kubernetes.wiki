@@ -50,3 +50,9 @@ kubectl get pvc
 ```sh
 kubectl get pods  
 ```
+
+* Logs
+
+```sh
+kubectl logs {nome_pod}  
+```
