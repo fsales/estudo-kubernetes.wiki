@@ -26,3 +26,11 @@ kubectl create -f {nome_pasta} ou {nome_arquivo.yaml}
 ```sh
 kubectl delete -f {nome_pasta} ou {nome_arquivo.yaml}
 ```
+
+* Listar secret 
+
+```sh
+kubectl get secret  
+```
+
+
