@@ -33,11 +33,14 @@ kubectl delete -f {nome_pasta} ou {nome_arquivo.yaml}
 kubectl get secret  
 ```
 
-
 * Listar deployment 
 
 ```sh
 kubectl get deployment  
 ```
 
+* Listar volumes 
 
+```sh
+kubectl get pvc  
+```
