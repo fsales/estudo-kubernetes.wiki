@@ -51,6 +51,12 @@ kubectl get pvc
 kubectl get pods  
 ```
 
+* Listar services
+
+```sh
+kubectl get services
+```
+
 * Logs
 
 ```sh
