@@ -34,3 +34,10 @@ kubectl get secret
 ```
 
 
+* Listar deployment 
+
+```sh
+kubectl get deployment  
+```
+
+
