@@ -73,3 +73,14 @@ kubectl apply {diretorio}/{nome_arquivo.yaml}
 ```sh
 minikube service {nome_service} --url
 ```
+
+* Lista addons
+```sh
+minikube addons list
+```
+
+* Habilitar addons
+```sh
+minikube addons enable {nome_addons}
+```
+
