@@ -44,3 +44,9 @@ kubectl get deployment
 ```sh
 kubectl get pvc  
 ```
+
+* Listar pods 
+
+```sh
+kubectl get pods  
+```
