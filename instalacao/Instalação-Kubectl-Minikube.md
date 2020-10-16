@@ -9,3 +9,4 @@
 * Instalação de plugin
 
 1. [Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools)
+2. [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)
