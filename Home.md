@@ -14,3 +14,9 @@ minikube start
 ```sh
 minikube status
 ```
+
+* Criação 
+
+```sh
+kubectl create -f {nome_pasta} ou {nome_arquivo.yaml}
+```
