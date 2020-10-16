@@ -56,3 +56,9 @@ kubectl get pods
 ```sh
 kubectl logs {nome_pod}  
 ```
+
+* Aplicar modificações
+
+```sh
+kubectl apply {diretorio}/{nome_arquivo.yaml}
+```
