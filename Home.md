@@ -93,3 +93,8 @@ minikube dashboard
 ```sh
 kubectl create namespace {nome-namespace}
 ```
+
+* Listar namespace
+```sh
+kubectl get namespace
+```
