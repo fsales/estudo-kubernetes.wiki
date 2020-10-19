@@ -88,3 +88,8 @@ minikube addons enable {nome_addons}
 ```sh
 minikube dashboard
 ```
+
+* Criar namespace
+```sh
+kubectl create namespace {nome-namespace}
+```
