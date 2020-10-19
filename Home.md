@@ -84,3 +84,7 @@ minikube addons list
 minikube addons enable {nome_addons}
 ```
 
+* Dashboard
+```sh
+minikube dashboard
+```
